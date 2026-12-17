@@ -1,9 +1,9 @@
 {
   "packageName": "com.sudhanshu.mathsbj",
-  "versionCode": 101263,
-  "versionName": "1.0.128",
+  "versionCode": 101264,
+  "versionName": "1.0.129",
   "apkUrl": "https://github.com/sudhanshu1920/mathsbj-updates/releases/download/latest/MathMaster-release.apk",
-  "sha256": "5c81a6636bdf529b8dbbfb98f87fd2bdde448e17c896d6561c63669dba754faa",
-  "releaseNotes": "MathMaster build 101263",
-  "publishedAt": "2026-12-17T07:10:35.785673+00:00"
+  "sha256": "4429c5a339e8c25f3951341850c9b9b9b30df83e5d220a4032b8ad4bcc660020",
+  "releaseNotes": "MathMaster build 101264",
+  "publishedAt": "2026-12-17T16:26:55.270278+00:00"
 }
